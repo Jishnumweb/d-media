@@ -17,7 +17,7 @@ export default function Videos() {
       {/* Video */}
       <div className="w-full lg:aspect-[16/7] aspect-[16/9] overflow-hidden">
         <video
-          src="/images/vide2.mp4"
+          src="https://player.cloudinary.com/embed/?cloud_name=didazuttz&public_id=vide2_y6icza&profile=cld-default"
           autoPlay
           muted
           loop
